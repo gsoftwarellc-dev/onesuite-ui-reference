@@ -1,7 +1,7 @@
 
   # Interactive Prototype Design
 
-  This is a code bundle for Interactive Prototype Design. The original project is available at https://www.figma.com/design/D10TkyXnC9l3RPuCpisEeL/Interactive-Prototype-Design.
+Live link to view : https://gains-reply-71528246.figma.site/l
 
   ## Running the code
 
