@@ -1,7 +1,7 @@
 
   # Interactive Prototype Design
 
-Live link to view : https://gains-reply-71528246.figma.site/l
+Live link to view : https://gains-reply-71528246.figma.site/
 
   ## Running the code
 
